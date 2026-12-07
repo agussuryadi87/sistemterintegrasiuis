@@ -1,0 +1,84 @@
+/* Telusur capaian kinerja & anggaran — dipakai SIM Kinerja dan SIRKAT (kedua tema). */
+.tls-hijau { --tls: #1f8a4c; --tls-muda: #e7f5ec; --tls-teks: #14532d; }
+.tls-biru { --tls: #1f5fbf; --tls-muda: #e8f0fd; --tls-teks: #163f80; }
+.tls-ungu { --tls: #6a4ce2; --tls-muda: #efebfd; --tls-teks: #43279e; }
+.tls-jingga { --tls: #d9700d; --tls-muda: #fdf0e2; --tls-teks: #8a4608; }
+.tls-kuning { --tls: #c28a00; --tls-muda: #fdf4d9; --tls-teks: #6f4e00; }
+.tls-merah { --tls: #c53030; --tls-muda: #fdeaea; --tls-teks: #8f1d1d; }
+.tls-abu { --tls: #7b8494; --tls-muda: #eef0f4; --tls-teks: #3c4453; }
+
+.tls-saring { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; margin: 0 0 14px; }
+.tls-saring label { display: flex; flex-direction: column; gap: 4px; font-size: .78rem; font-weight: 600; color: #4a5263; }
+.tls-saring select { min-width: 150px; max-width: 100%; }
+.tls-saring label.tls-lebar { flex: 1 1 260px; max-width: 460px; }
+.tls-saring .tls-aksi { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+.tls-rantai { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 16px; font-size: .78rem; color: #4a5263; }
+.tls-rantai span { background: #fff; border: 1px solid #e2e6ee; border-radius: 999px; padding: 4px 11px; }
+.tls-rantai i { font-style: normal; color: #98a0b0; }
+
+.tls-kartu-baris { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin: 0 0 18px; }
+.tls-kartu { background: #fff; border: 1px solid #e4e8f0; border-top: 4px solid var(--tls); border-radius: 12px; padding: 13px 15px 12px; box-shadow: 0 1px 2px rgba(20, 30, 60, .05); display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.tls-kartu > span:first-child { font-size: .78rem; font-weight: 600; color: #3c4453; }
+.tls-kartu > b { font-size: 1.55rem; line-height: 1.15; color: #111; overflow-wrap: anywhere; }
+.tls-kartu > small { font-size: .74rem; color: #565e6e; line-height: 1.35; }
+
+.tls-meter { display: block; height: 7px; border-radius: 6px; background: #edf0f5; overflow: hidden; }
+.tls-meter > i { display: block; height: 100%; border-radius: 6px; background: var(--tls); }
+.tls-sel-meter { min-width: 130px; }
+.tls-sel-meter .tls-meter { display: inline-block; width: calc(100% - 52px); vertical-align: middle; }
+.tls-sel-meter em { display: inline-block; width: 48px; text-align: right; font-style: normal; font-size: .82rem; vertical-align: middle; color: #111; }
+
+.tls-lencana { display: inline-block; background: var(--tls-muda); color: var(--tls-teks); border-radius: 999px; padding: 2px 9px; font-size: .72rem; font-weight: 600; line-height: 1.5; }
+.tls-sub { display: block; font-size: .74rem; color: #626a7a; font-weight: 400; }
+.tabel.tls-tabel td { vertical-align: middle; text-align: left; }
+.tabel.tls-tabel td.tls-kanan, .tabel.tls-tabel th.tls-kanan { text-align: right; }
+.tls-kanan { text-align: right; white-space: nowrap; }
+.tls-indikator, .tls-indikator p, .tls-indikator li, .tls-indikator h3, .tls-kartu { text-align: left; }
+.tls-kosong { padding: 34px 18px; text-align: center; color: #565e6e; }
+
+.tls-indikator { background: #fff; border: 1px solid #e4e8f0; border-radius: 14px; margin: 0 0 14px; overflow: hidden; }
+.tls-indikator > header { padding: 12px 16px; background: linear-gradient(180deg, #f6f8fc, #fff); border-bottom: 1px solid #e9ecf3; }
+.tls-ind-judul { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.tls-ind-judul code { background: #1f5fbf; color: #fff; border-radius: 6px; padding: 2px 8px; font-size: .74rem; }
+.tls-ind-judul .tls-sub { display: inline; }
+.tls-indikator h3 { margin: 7px 0 3px; font-size: .98rem; line-height: 1.4; color: #111; }
+.tls-indikator header p { margin: 0; font-size: .8rem; color: #4a5263; }
+.tls-prog { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1.3fr) minmax(0, 1.2fr) minmax(0, 1.2fr); gap: 12px 18px; padding: 14px 16px; border-bottom: 1px solid #eef0f5; }
+.tls-prog:last-child { border-bottom: 0; }
+.tls-prog:target { background: #fffbe8; }
+.tls-prog > div { min-width: 0; }
+.tls-prog-nama > b { display: block; font-size: .9rem; line-height: 1.4; color: #111; overflow-wrap: anywhere; }
+.tls-baris { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+.tls-prog-kol { display: flex; flex-direction: column; gap: 5px; }
+.tls-prog-kol > b { font-size: .9rem; color: #111; }
+.tls-prog-kol > small { font-size: .74rem; color: #565e6e; line-height: 1.4; overflow-wrap: anywhere; }
+.tls-label { font-size: .68rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #737b8c; }
+.tls-rinci { grid-column: 1 / -1; }
+.tls-rinci > summary { cursor: pointer; font-size: .8rem; font-weight: 600; color: #1f5fbf; width: max-content; max-width: 100%; }
+.tls-rinci-isi { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; margin-top: 10px; background: #f8f9fc; border-radius: 10px; padding: 12px 14px; }
+.tls-rinci-isi h4 { margin: 0 0 6px; font-size: .8rem; color: #111; }
+.tls-rinci-isi ul { list-style: none; margin: 0 0 8px; padding: 0; }
+.tls-rinci-isi li { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px dashed #dfe3ec; font-size: .82rem; color: #111; }
+.tls-rinci-isi li span { min-width: 0; overflow-wrap: anywhere; }
+.tls-rinci-isi li em { display: block; font-style: normal; font-size: .73rem; color: #626a7a; }
+.tls-rinci-isi li b { white-space: nowrap; }
+.tls-rinci-isi p { font-size: .82rem; }
+
+@media (max-width: 1200px) {
+  .tls-kartu-baris { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tls-prog { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); }
+  .tls-prog-nama { grid-column: 1 / -1; }
+}
+@media (max-width: 760px) {
+  .tls-kartu-baris { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .tls-kartu { padding: 10px 11px; }
+  .tls-kartu > b { font-size: 1.2rem; }
+  .tls-prog { grid-template-columns: minmax(0, 1fr); }
+  .tls-rinci-isi { grid-template-columns: minmax(0, 1fr); }
+  .tls-saring label, .tls-saring label.tls-lebar { flex: 1 1 100%; max-width: none; }
+  .tls-saring .tls-aksi { margin-left: 0; width: 100%; }
+}
+@media print {
+  .tls-saring, .tls-rinci > summary { display: none !important; }
+  .tls-indikator, .tls-prog, .tls-kartu { break-inside: avoid; box-shadow: none; }
+}

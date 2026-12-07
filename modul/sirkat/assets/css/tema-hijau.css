@@ -1,0 +1,68 @@
+/* Tema "Hijau klasik" SIRKAT — dibuat otomatis (biru/navy -> hijau #0c2c25). Aktif bila <html> ber-kelas tema-hijau. */
+html.tema-hijau:not(#_) { --merek-900: #0c2c26; --merek-800: #0c2c26; --merek-700: #0c2c26; --merek-600: #0c2c26; --aksen:        #0c2c26; --aksen-600:    #0c2c26; --aksen-700:    #0c2c26; --tautan:    #0f352d; --biru:      #13443a; --biru-50:   #f0f5f4; --ungu:      #164f43; --ungu-50:   #f2f6f5; --bayang:    0 1px 2px rgba(12, 44, 38,.06); --bayang-md: 0 1px 2px rgba(12, 44, 38,.07), 0 8px 20px -10px rgba(12, 44, 38,.15); --bayang-lg: 0 16px 40px -12px rgba(12, 44, 38,.20); }
+html.tema-hijau:not(#_) .stat { --stat-warna: #0c2c26; }
+html.tema-hijau:not(#_) .stat.induk { --stat-warna: #0c2c26; --stat-tua: #0c2c26; --stat-muda: #0c2c26; }
+html.tema-hijau:not(#_) .stat.biru { --stat-warna: #0c2c26; --stat-tua: #0c2c26; }
+html.tema-hijau:not(#_) .stat.toska { --stat-warna: #0c2c26; --stat-tua: #0e342c; --stat-muda: #7bb8ac; --stat-rona: #e4eeec; --stat-pudar: #f7faf9; }
+html.tema-hijau:not(#_) .stat.ungu { --stat-warna: #124037; --stat-tua: #175649; --stat-muda: #a6cfc7; --stat-rona: #edf4f2; --stat-pudar: #fbfcfc; }
+html.tema-hijau:not(#_) .stat.emas { --stat-warna: #0c2c26; --stat-tua: #0c2c26; }
+html.tema-hijau:not(#_) :where(.grid-stat > .stat):nth-child(5n+1) { --stat-warna: #0c2c26; --stat-tua: #0c2c26; --stat-muda: #0c2c26; }
+html.tema-hijau:not(#_) :where(.grid-stat > .stat):nth-child(5n+2) { --stat-warna: #0c2c26; --stat-tua: #0c2c26; }
+html.tema-hijau:not(#_) :where(.grid-stat > .stat):nth-child(5n+5) { --stat-warna: #124037; --stat-tua: #175649; --stat-muda: #a6cfc7; --stat-rona: #edf4f2; --stat-pudar: #fbfcfc; }
+html.tema-hijau:not(#_) table.tabel-rab tr.baris-program > td { background: linear-gradient(90deg, #e5eeec 0%, #eff4f3 55%, #f8fafa 100%); border-top: 2px solid #b2d6cf; box-shadow: inset 5px 0 0 var(--merek-700, #0c2c26); color: #0c2c26; }
+html.tema-hijau:not(#_) table.tabel-rab tr.baris-program:hover > td { background: linear-gradient(90deg, #dbe8e5 0%, #e8f0ef 55%, #f2f7f6 100%); }
+html.tema-hijau:not(#_) table.tabel-rab tr.baris-program > td b,
+html.tema-hijau:not(#_) table.tabel-rab tr.baris-program > td .tebal { color: #0c2c26; }
+html.tema-hijau:not(#_) table.tabel-rab tr.baris-program > td code { color: var(--merek-700, #0c2c26); }
+html.tema-hijau:not(#_) table.tabel-rab tr.baris-program .lc { box-shadow: 0 0 0 1px rgba(19, 71, 61, .25); }
+html.tema-hijau:not(#_) table.tabel-rab tr.baris-kegiatan > td { background: #f9fbfb; border-top: 2px solid var(--garis-2, #d5e4e1); }
+html.tema-hijau:not(#_) table.tabel-rab tr.baris-kegiatan > td:first-child { color: var(--merek-700, #0c2c26); }
+html.tema-hijau:not(#_) table.tabel-rab .label-kegiatan,
+html.tema-hijau:not(#_) table.tabel-ringkasan .label-kegiatan { color: var(--merek-700, #0c2c26); background: #eaf1f0; }
+html.tema-hijau:not(#_) table.tabel-ringkasan .huruf-kegiatan { color: var(--merek-700, #0c2c26); }
+html.tema-hijau:not(#_) .pohon-kelompok > summary { color: var(--merek-700, #0c2c26); box-shadow: inset 4px 0 0 var(--merek-700, #0c2c26); }
+html.tema-hijau:not(#_) .pohon-kode { color: var(--merek-700, #0c2c26); }
+html.tema-hijau:not(#_) .btn-utama { box-shadow: 0 1px 2px rgba(12, 44, 38,.18); }
+html.tema-hijau:not(#_) .btn-saring { background: var(--merek-700, #0c2c26); }
+html.tema-hijau:not(#_) .btn-saring:hover { background: var(--merek-600, #0c2c26); }
+html.tema-hijau:not(#_) .notif-info { border-color: #cbe3de; color: #0e342d; }
+html.tema-hijau:not(#_) .tirai { background: rgba(12, 44, 38,.5); }
+html.tema-hijau:not(#_) .angka-besar { color: var(--merek-700, #0c2c26); }
+html.tema-hijau:not(#_) .rk-saring .rk-label { color: var(--merek-700, #0c2c26); }
+html.tema-hijau:not(#_) .tambah-tanggal:hover { color: var(--merek-700, #0c2c26); }
+html.tema-hijau:not(#_) .panel-kolom { box-shadow: 0 10px 28px -8px rgba(12, 44, 38,.22); }
+html.tema-hijau:not(#_) .masuk-kartu { box-shadow: 0 1px 2px rgba(12, 44, 38,.05),
+              0 8px 20px -6px rgba(12, 44, 38,.10),
+              0 28px 56px -20px rgba(12, 44, 38,.18); }
+html.tema-hijau:not(#_) .panel-form .logo { filter: drop-shadow(0 3px 8px rgba(12, 44, 38,.16)); }
+html.tema-hijau:not(#_) .putus-telaah .fl,
+html.tema-hijau:not(#_) .putus-keputusan .fl { color: var(--merek-700, #0c2c26); }
+html.tema-hijau:not(#_) { --merek-900: #0c2c26; --merek-800: #0c2c26; --merek-700: #0c2c26; --merek-600: #0c2c26; --merek-500: #89bfb4; --merek-300: #c6e0db; --merek-100: #d6e5e2; --merek-50: #f2f6f5; --aksen: #0c2c26; --aksen-600: #0c2c26; --aksen-700: #0c2c26; --aksen-50: #ebf2f1; --tautan: #0c2c26; --mac-biru: #13473d; --garis: #dce9e6; --bayang: 0 1px 2px rgba(12, 44, 38, .05); --bayang-md: 0 1px 2px rgba(12, 44, 38, .05), 0 10px 26px -14px rgba(12, 44, 38, .22); --bayang-lg: 0 24px 60px -16px rgba(12, 44, 38, .35); }
+html.tema-hijau:not(#_) .sisi { background: rgba(235, 242, 241, .85) !important; }
+html.tema-hijau:not(#_) .sisi-merek img { background: linear-gradient(180deg, #fff, #eaf2f0); }
+html.tema-hijau:not(#_) .sisi-nav a[href*="h=dashboard"] .ikon { background: #195a4d; }
+html.tema-hijau:not(#_) .sisi-nav a[href*="h=ringkasan"] .ikon { background: #72b3a6; }
+html.tema-hijau:not(#_) .sisi-nav a[href*="h=monev"] .ikon { background: #195a4d; }
+html.tema-hijau:not(#_) .sisi-nav a[href*="h=fakultas"] .ikon { background: #72b3a6; }
+html.tema-hijau:not(#_) .sisi-nav a[href*="h=laporan"] .ikon { background: #195a4d; }
+html.tema-hijau:not(#_) .avatar { background: radial-gradient(circle at 32% 26%, #0c2c26, #0c2c26 72%) !important; }
+html.tema-hijau:not(#_) .kartu { box-shadow: 0 1px 2px rgba(12, 44, 38, .05), 0 10px 26px -18px rgba(12, 44, 38, .22); }
+html.tema-hijau:not(#_) table.tabel thead th { background: #0c2c26; }
+html.tema-hijau:not(#_) body { --garis-kotak: #b5d7d0; --garis-dalam: #d5e4e1; }
+html.tema-hijau:not(#_) body .kartu,
+html.tema-hijau:not(#_) body .panel { box-shadow: 0 1px 2px rgba(12, 44, 38,.06), 0 6px 16px -10px rgba(12, 44, 38,.18) !important; }
+html.tema-hijau:not(#_) body .stat,
+html.tema-hijau:not(#_) body .grid-stat > * { box-shadow: 0 1px 2px rgba(12, 44, 38,.05) !important; }
+html.tema-hijau:not(#_) body .grafik-batang .jalur { background: #e8f1ef; }
+html.tema-hijau:not(#_) body input:not([type=checkbox]):not([type=radio]):not([type=range]):not(.mac-cari input),
+html.tema-hijau:not(#_) body select,
+html.tema-hijau:not(#_) body textarea { border-color: #a3cec5 !important; }
+html.tema-hijau:not(#_) .pengguna-tarik { border: 1.5px solid #b5d7d0; box-shadow: 0 24px 60px -16px rgba(12, 44, 38,.35); }
+html.tema-hijau:not(#_) .pt-kepala { border-bottom: 1px solid #d5e4e1; }
+html.tema-hijau:not(#_) .pengguna-tarik a:hover, html.tema-hijau:not(#_) .pengguna-tarik form > button:hover { background: #f0f6f5; }
+html.tema-hijau:not(#_) .pilih-tema-grup { border-top: 1px solid #d5e4e1; border-bottom: 1px solid #d5e4e1; }
+html.tema-hijau:not(#_) .pilih-tema-pilihan button[data-tema="kantor"] i { background: linear-gradient(90deg, #e5eeec 0 30%, #fff 30%), #fff; box-shadow: inset 0 9px 0 #0c2c26, 0 0 0 1px var(--garis-2); }
+html.tema-hijau:not(#_) .pilih-tema-pilihan button[data-tema="kantor"].aktif i { box-shadow: inset 0 9px 0 #0c2c26, 0 0 0 2px #c49a45; }
+
+/* Garis kotak hitam (14 Nov 2026) */
+html.tema-hijau:not(#_) body { --garis-kotak: #111; }

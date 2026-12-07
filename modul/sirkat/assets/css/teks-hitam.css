@@ -1,0 +1,532 @@
+/* Teks hitam pekat (dibuat otomatis, 14 Nov 2026): semua warna teks abu-abu diganti #111. Dimuat TERAKHIR. */
+/* dari app.css */
+html:not(#_) .stat .label { color: #111111 !important; }
+html:not(#_) .stat .ket { color: #111111 !important; }
+/* dari tema-macos.css */
+html:not(#_) .cari-menu { color: #111111 !important; }
+html:not(#_) .sisi-merek .sub { color: #111111 !important; }
+html:not(#_) .sisi-grup { color: #111111 !important; }
+html:not(#_) .sisi-kaki { color: #111111 !important; }
+html:not(#_) .sisi-kaki .inst { color: #111111 !important; }
+html:not(#_) .sisi-kaki .hak { color: #111111 !important; }
+/* dari tema-hijau.css */
+
+html:not(#_) body { --teks: #111; --teks-2: #111; --teks-3: #1c1c1c; --teks-4: #333; --teks-data: #000; }
+
+/* Ketajaman teks (14 Nov 2026): tanpa pelembutan huruf, bobot sedang, ukuran label kecil dinaikkan */
+html:not(#_), html:not(#_) body { -webkit-font-smoothing: auto !important; -moz-osx-font-smoothing: auto !important; text-rendering: optimizeLegibility; }
+html:not(#_) body label, html:not(#_) body .cek, html:not(#_) body .cek span { font-weight: 500 !important; font-size: max(.9rem, 12px) !important; color: #000 !important; }
+html:not(#_) body label.cek, html:not(#_) body .cek { gap: 6px; }
+html:not(#_) body small, html:not(#_) body .ket, html:not(#_) body .lemah { font-weight: 500; color: #111 !important; }
+
+/* Program Kerja (RKAT): isian dalam tabel tanpa kotak garis, teks rata kiri (14 Nov 2026) */
+html:not(#_) body td.sel textarea.v-unit,
+html:not(#_) body td.sel input.v-unit,
+html:not(#_) body td.sel input[type=number],
+html:not(#_) body td.sel input[type=date] {
+  border: 0 !important; box-shadow: none !important; background: transparent !important; outline: 0 !important; border-radius: 0 !important; text-align: left;
+}
+html:not(#_) body td.sel textarea.v-unit:focus,
+html:not(#_) body td.sel input.v-unit:focus { background: rgba(31,95,191,.06) !important; box-shadow: inset 0 -2px 0 #111 !important; }
+html:not(#_) body table.xl input:not([type=checkbox]):not([type=radio]),
+html:not(#_) body table.xl textarea,
+html:not(#_) body table.xl select {
+  border: 0 !important; box-shadow: none !important; background: transparent !important; outline: 0 !important; border-radius: 0 !important;
+}
+html:not(#_) body table.xl td, html:not(#_) body table.xl td * { text-align: left; }
+html:not(#_) body table.xl td.angka, html:not(#_) body table.xl td.num, html:not(#_) body table.xl td.ctr, html:not(#_) body table.xl td.ctr * { text-align: inherit; }
+
+/* Program Kerja: tanpa garis/sorotan saat isian diklik (14 Nov 2026) */
+html:not(#_) body table.xl input:focus, html:not(#_) body table.xl textarea:focus, html:not(#_) body table.xl select:focus,
+html:not(#_) body td.sel textarea.v-unit:focus, html:not(#_) body td.sel input.v-unit:focus,
+html:not(#_) body table.xl td:focus-within, html:not(#_) body table.xl td.sel:focus-within {
+  box-shadow: none !important; outline: 0 !important; border: 0 !important; background: transparent !important;
+}
+html:not(#_) body table input:focus, html:not(#_) body table textarea:focus, html:not(#_) body table select:focus,
+html:not(#_) body table td:focus-within { box-shadow: none !important; outline: 0 !important; }
+
+/* Tombol putih di dalam kepala tabel gelap (mis. "Ubah" peran): teks harus gelap agar terbaca */
+html:not(#_) body thead th .btn, html:not(#_) body thead th .btn * , html:not(#_) body thead th button.btn-garis, html:not(#_) body thead th button.btn-garis * { color: #111 !important; -webkit-text-fill-color: #111 !important; }
+html:not(#_) body thead th .btn-hantu, html:not(#_) body thead th .btn-hantu * { color: #fff !important; -webkit-text-fill-color: #fff !important; }
+
+/* Tombol "Ubah" di kepala tabel gelap: emas krem, isi di tengah, ikon terlihat */
+html:not(#_) body thead th .btn.btn-garis {
+  background: #f3dfa8 !important; border: 0 !important; box-shadow: 0 1px 2px rgba(0,0,0,.25) !important;
+  display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 6px !important;
+  min-width: 78px; padding: 5px 14px !important; font-weight: 700 !important; letter-spacing: .01em; border-radius: 8px !important;
+}
+html:not(#_) body thead th .btn.btn-garis:hover { background: #ffeab8 !important; }
+html:not(#_) body thead th .btn.btn-garis svg, html:not(#_) body thead th .btn.btn-garis svg * { stroke: #111 !important; color: #111 !important; flex: 0 0 auto; }
+
+/* Garis tabel hitam (14 Nov 2026) */
+html:not(#_) body table { border-collapse: collapse !important; }
+html:not(#_) body table tbody td, html:not(#_) body table tfoot td, html:not(#_) body table tfoot th, html:not(#_) body table tbody th {
+  border: 1px solid #111 !important;
+}
+html:not(#_) body table thead th { border: 1px solid #111 !important; border-color: rgba(255,255,255,.28) #111 #111 rgba(255,255,255,.28) !important; }
+html:not(#_) body .tabel-bungkus, html:not(#_) body .tabel-gulung, html:not(#_) body .tabel-wrap { border: 1.5px solid #111 !important; }
+/* tabel tata letak / bagan tidak digaris */
+html:not(#_) body table.tanpa-garis td, html:not(#_) body table.tanpa-garis th, html:not(#_) body .kalender table td, html:not(#_) body .kalender table th { border: 0 !important; }
+
+/* Seluruh isi tabel program kerja: hitam, termasuk tanggal & isian (14 Nov 2026) */
+html:not(#_) body table td input, html:not(#_) body table td select, html:not(#_) body table td textarea,
+html:not(#_) body table td input.tanggal, html:not(#_) body table td input.perkiraan, html:not(#_) body table td .perkiraan,
+html:not(#_) body table td .v-unit, html:not(#_) body table td .satuan, html:not(#_) body table td .sub, html:not(#_) body table td small, html:not(#_) body table td span {
+  color: #111 !important; -webkit-text-fill-color: #111 !important; opacity: 1 !important;
+}
+html:not(#_) body table td input[type="date"]::-webkit-datetime-edit, html:not(#_) body table td input[type="date"]::-webkit-datetime-edit-fields-wrapper,
+html:not(#_) body table td input[type="date"]::-webkit-datetime-edit-text, html:not(#_) body table td input[type="date"]::-webkit-datetime-edit-month-field,
+html:not(#_) body table td input[type="date"]::-webkit-datetime-edit-day-field, html:not(#_) body table td input[type="date"]::-webkit-datetime-edit-year-field { color: #111 !important; }
+html:not(#_) body table td input::placeholder, html:not(#_) body table td textarea::placeholder { color: #111 !important; opacity: .55 !important; }
+html:not(#_) body table td input[type="date"]::-webkit-calendar-picker-indicator { opacity: .9; filter: brightness(0); }
+html:not(#_) body td.kolom-no, html:not(#_) body td.kk-no { text-align: center !important; }
+
+/* Angka & isian tabel program kerja: sejajar tengah dan hitam (14 Nov 2026) */
+html:not(#_) body table.xl tbody td { vertical-align: middle !important; }
+html:not(#_) body table.xl tbody td.sel input.sel-tw,
+html:not(#_) body table.xl tbody td.sel input[type=number] { text-align: center !important; }
+html:not(#_) body table.xl tbody td.hitung, html:not(#_) body table.xl tbody td.hitung * {
+  text-align: center !important; color: #111 !important; -webkit-text-fill-color: #111 !important; font-weight: 600;
+}
+html:not(#_) body table.xl tbody td.hitung code { background: none !important; padding: 0 !important; }
+html:not(#_) body table.xl tbody td.sel-lama input { text-align: center !important; }
+html:not(#_) body table.xl tbody td.sel-lama input::placeholder { text-align: center; }
+html:not(#_) body table.xl tbody td.sel-pagu, html:not(#_) body table.xl tbody td.sel-pagu a { color: #111 !important; }
+
+/* Ukuran tulisan semua isian seragam 14px, termasuk di HP (14 Nov 2026) */
+html:not(#_) body input:not([type=hidden]):not([type=radio]):not([type=checkbox]):not([type=range]):not([type=file]),
+html:not(#_) body select, html:not(#_) body textarea { font-size: 14px !important; }
+html:not(#_) body input[type=date]::-webkit-datetime-edit, html:not(#_) body input[type=time]::-webkit-datetime-edit { font-size: 14px !important; }
+
+/* Tabel program kerja: seluruh tulisan satu ukuran, rapi & profesional (14 Nov 2026) */
+html:not(#_) body table.xl tbody td, html:not(#_) body table.xl tbody td code, html:not(#_) body table.xl tbody td a:not(.btn),
+html:not(#_) body table.xl tbody td input:not([type=hidden]):not([type=checkbox]):not([type=radio]), html:not(#_) body table.xl tbody td select,
+html:not(#_) body table.xl tbody td textarea, html:not(#_) body table.xl tbody td .v-unit, html:not(#_) body table.xl tbody td .sub,
+html:not(#_) body table.xl tbody td button.tambah-tanggal {
+  font-size: 12.5px !important; line-height: 1.45 !important; font-family: inherit !important;
+}
+html:not(#_) body table.xl tbody td input::placeholder, html:not(#_) body table.xl tbody td textarea::placeholder { font-size: 12.5px !important; }
+html:not(#_) body table.xl tbody td input[type="date"]::-webkit-datetime-edit { font-size: 12.5px !important; }
+html:not(#_) body table.xl tbody td input.v-unit.v-unit.v-unit[class], html:not(#_) body table.xl tbody td input[type].v-unit.v-unit.v-unit { font-size: 12.5px !important; }
+
+/* Judul kolom tabel program kerja: ukuran sama dengan isi tabel (14 Nov 2026) */
+html:not(#_) body table.xl thead th, html:not(#_) body table.xl thead th *:not(svg):not(.btn):not(.btn *) { font-size: 13px !important; line-height: 1.35 !important; }
+
+/* Kolom PIC / Unit Pengampu & Skala Prioritas: isi di tengah (14 Nov 2026) */
+html:not(#_) body table.xl tbody td.sel-pic, html:not(#_) body table.xl tbody td.sel-pic .potong,
+html:not(#_) body table.xl tbody td.sel-prioritas { text-align: center !important; }
+html:not(#_) body table.xl tbody td.sel-prioritas { vertical-align: middle !important; }
+html:not(#_) body table.xl tbody td.sel-prioritas * { margin-left: auto; margin-right: auto; }
+
+/* Tabel Rincian Anggaran: kotak centang & isi tidak menempel ke tepi (14 Nov 2026) */
+html:not(#_) body table.tabel-rab th:first-child, html:not(#_) body table.tabel-rab td:first-child { padding-left: 16px !important; }
+html:not(#_) body table.tabel-rab th:last-child, html:not(#_) body table.tabel-rab td:last-child { padding-right: 16px !important; }
+html:not(#_) body table.tabel-rab td input[type="checkbox"], html:not(#_) body table.tabel-rab th input[type="checkbox"] { margin: 0 6px 0 0 !important; }
+html:not(#_) body table.tabel-rab td:first-child { gap: 8px; }
+html:not(#_) body table.tabel-rab th:first-child, html:not(#_) body table.tabel-rab td:first-child { padding-left: 26px !important; }
+html:not(#_) body table.tabel-rab th:last-child, html:not(#_) body table.tabel-rab td:last-child { padding-right: 22px !important; }
+
+/* Tabel Rincian Anggaran: ada ruang antara garis tepi bingkai dan tabel (14 Nov 2026) */
+html:not(#_) body .tabel-bungkus:has(table.tabel-rab) { padding: 10px !important; border-radius: 12px; background: #fff; }
+html:not(#_) body .tabel-bungkus:has(table.tabel-rab) > table.tabel-rab { border: 1px solid #111; }
+html:not(#_) body table.tabel-rab th:first-child, html:not(#_) body table.tabel-rab td:first-child { padding-left: 14px !important; }
+html:not(#_) body table.tabel-rab th:last-child, html:not(#_) body table.tabel-rab td:last-child { padding-right: 14px !important; }
+
+/* Rincian Anggaran: kotak garis hitam utuh & kolom No sesuai isi (14 Nov 2026) */
+html:not(#_) body .tabel-bungkus:has(table.tabel-rab) { border: 1.5px solid #111 !important; border-radius: 12px; }
+html:not(#_) body .tabel-bungkus:has(table.tabel-rab) > table.tabel-rab { border: 1.5px solid #111 !important; }
+html:not(#_) body table.tabel-rab thead th:first-child { width: 1% !important; min-width: 0 !important; white-space: nowrap; padding-left: 10px !important; padding-right: 10px !important; }
+html:not(#_) body table.tabel-rab tbody td:first-child { padding-left: 10px !important; padding-right: 8px !important; white-space: nowrap; }
+html:not(#_) body table.tabel-rab thead th:last-child, html:not(#_) body table.tabel-rab tbody td:last-child { border-right: 0 !important; }
+html:not(#_) body table.tabel-rab tbody td[colspan]:first-child { white-space: normal; }
+
+/* Kepala kartu: tinggi mengikuti tulisan (14 Nov 2026) */
+html:not(#_) body .kartu-kepala { padding: 7px 14px !important; min-height: 0 !important; height: auto !important; }
+html:not(#_) body .kartu-kepala h2 { font-size: .92rem !important; line-height: 1.3 !important; margin: 0 !important; }
+
+/* Kepala kartu: warna navy sama dengan judul kolom tabel (14 Nov 2026) */
+html:not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) { background: #102544 !important; border-bottom: 1px solid #111 !important; }
+html:not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) h2, html:not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) h2 *,
+html:not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) .ket { color: #fff !important; -webkit-text-fill-color: #fff !important; }
+html:not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) svg { stroke: #fff !important; color: #fff !important; }
+html:not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) { border-top-left-radius: 11px; border-top-right-radius: 11px; }
+
+/* Baris judul program/kelompok: tanpa penanda biru tua di sudut kiri (14 Nov 2026) */
+html:not(#_) body table.tabel-rab tr.baris-program > td, html:not(#_) body table.tabel-rab tr.baris-kegiatan > td,
+html:not(#_) body table.tabel-ringkasan tr > td:first-child, html:not(#_) body .pohon-kelompok > summary,
+html:not(#_) body table.tabel tbody tr.baris-baru > td:first-child { box-shadow: none !important; }
+html:not(#_) body table.tabel-rab tr.baris-program > td:first-child { border-left: 0 !important; }
+
+/* Garis tabel tetap muncul saat digulir: model border terpisah (bukan collapse) (14 Nov 2026) */
+html:not(#_) body table { border-collapse: separate !important; border-spacing: 0 !important; }
+html:not(#_) body table th, html:not(#_) body table td { border-width: 0 1px 1px 0 !important; }
+html:not(#_) body table.matriks th, html:not(#_) body table.matriks td { border-width: 0 1px 1px 0 !important; }
+html:not(#_) body table:not(.tanpa-garis) { border-top: 1px solid #111; border-left: 1px solid #111; }
+html:not(#_) body .tabel-bungkus > table, html:not(#_) body .tabel-gulung > table, html:not(#_) body .tabel-wrap > table { border-top: 0 !important; border-left: 0 !important; }
+html:not(#_) body table.tanpa-garis th, html:not(#_) body table.tanpa-garis td { border-width: 0 !important; }
+html:not(#_) body .kalender table { border-top: 0 !important; border-left: 0 !important; }
+
+/* Tombol Portal: emas (14 Nov 2026) */
+html:not(#_) body a[title="Kembali ke Daftar Modul"] { background: #f3dfa8 !important; border: 1px solid #111 !important; color: #111 !important; font-weight: 700 !important; box-shadow: 0 1px 2px rgba(0,0,0,.2) !important; }
+html:not(#_) body a[title="Kembali ke Daftar Modul"]:hover { background: #ffeab8 !important; }
+html:not(#_) body a[title="Kembali ke Daftar Modul"] span, html:not(#_) body a[title="Kembali ke Daftar Modul"] svg, html:not(#_) body a[title="Kembali ke Daftar Modul"] svg * { color: #111 !important; stroke: #111 !important; -webkit-text-fill-color: #111 !important; }
+
+/* Kepala kartu: latar putih, tulisan hitam (14 Nov 2026) */
+html:not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) { background: #fff !important; border-bottom: 1px solid #111 !important; }
+html:not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) h2, html:not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) h2 *,
+html:not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) .ket, html:not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) .lemah,
+html:not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) .kecil, html:not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) span { color: #111 !important; -webkit-text-fill-color: #111 !important; }
+html:not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) svg { stroke: #111 !important; color: #111 !important; }
+
+/* Tombol Portal: hijau UIS (14 Nov 2026) */
+html:not(#_) body a[title="Kembali ke Daftar Modul"] { background: #1f9a45 !important; border: 1px solid #111 !important; color: #fff !important; }
+html:not(#_) body a[title="Kembali ke Daftar Modul"]:hover { background: #26ad4f !important; }
+html:not(#_) body a[title="Kembali ke Daftar Modul"] span, html:not(#_) body a[title="Kembali ke Daftar Modul"] svg, html:not(#_) body a[title="Kembali ke Daftar Modul"] svg * { color: #fff !important; stroke: #fff !important; -webkit-text-fill-color: #fff !important; }
+
+/* Tulisan tabel sama besar dengan tulisan dasbor — mudah dibaca (14 Nov 2026) */
+html:not(#_) body table td, html:not(#_) body table th, html:not(#_) body table td b, html:not(#_) body table td a:not(.btn),
+html:not(#_) body table td span:not(.lc):not(.lencana):not(.ikon):not(.avatar):not(.sub), html:not(#_) body table td code,
+html:not(#_) body table td input:not([type=hidden]):not([type=checkbox]):not([type=radio]), html:not(#_) body table td select, html:not(#_) body table td textarea { font-size: 13px !important; }
+html:not(#_) body table td .sub, html:not(#_) body table td small, html:not(#_) body table td .kecil, html:not(#_) body table td .lemah, html:not(#_) body table td .wkt { font-size: 12px !important; }
+html:not(#_) body table td .lc, html:not(#_) body table td .lencana, html:not(#_) body table td .label-kegiatan { font-size: 11.5px !important; }
+html:not(#_) body table td .btn, html:not(#_) body table td .btn * { font-size: 12px !important; }
+html:not(#_) body table thead th { font-size: 12px !important; }
+
+/* Penyempurnaan: isi tabel sedang, judul kolom sedikit lebih besar dari isi (14 Nov 2026) */
+html:not(#_) body table td, html:not(#_) body table td a:not(.btn), html:not(#_) body table td code,
+html:not(#_) body table td span:not(.lc):not(.lencana):not(.ikon):not(.avatar):not(.sub),
+html:not(#_) body table td input:not([type=hidden]):not([type=checkbox]):not([type=radio]), html:not(#_) body table td select, html:not(#_) body table td textarea { font-size: 12.5px !important; }
+html:not(#_) body table td b, html:not(#_) body table td strong { font-size: 13px !important; }
+html:not(#_) body table td .sub, html:not(#_) body table td small, html:not(#_) body table td .kecil, html:not(#_) body table td .lemah, html:not(#_) body table td .wkt { font-size: 11.5px !important; }
+html:not(#_) body table td .lc, html:not(#_) body table td .lencana, html:not(#_) body table td .label-kegiatan { font-size: 11px !important; }
+html:not(#_) body table thead th { font-size: 13px !important; font-weight: 700 !important; letter-spacing: .01em; }
+html:not(#_) body table thead tr + tr th { font-size: 12px !important; }
+html:not(#_) body table thead th .sub, html:not(#_) body table thead th small, html:not(#_) body table thead th .kecil { font-size: 11.5px !important; }
+
+/* Tulisan tabel diperkecil (14 Nov 2026) */
+html:not(#_) body table td, html:not(#_) body table td a:not(.btn), html:not(#_) body table td code,
+html:not(#_) body table td span:not(.lc):not(.lencana):not(.ikon):not(.avatar):not(.sub),
+html:not(#_) body table td input:not([type=hidden]):not([type=checkbox]):not([type=radio]), html:not(#_) body table td select, html:not(#_) body table td textarea { font-size: 11.5px !important; }
+html:not(#_) body table td b, html:not(#_) body table td strong { font-size: 12px !important; }
+html:not(#_) body table td .sub, html:not(#_) body table td small, html:not(#_) body table td .kecil, html:not(#_) body table td .lemah, html:not(#_) body table td .wkt { font-size: 10.5px !important; }
+html:not(#_) body table td .lc, html:not(#_) body table td .lencana, html:not(#_) body table td .label-kegiatan { font-size: 10px !important; }
+html:not(#_) body table td .btn, html:not(#_) body table td .btn * { font-size: 11px !important; }
+html:not(#_) body table thead th { font-size: 12px !important; }
+html:not(#_) body table thead tr + tr th { font-size: 11px !important; }
+html:not(#_) body table.xl tbody td, html:not(#_) body table.xl tbody td input, html:not(#_) body table.xl tbody td select, html:not(#_) body table.xl tbody td textarea, html:not(#_) body table.xl tbody td .v-unit { font-size: 11.5px !important; }
+
+/* Judul kolom semua tabel: biru UIS #1f5fbf (tema Kantor) (14 Nov 2026) */
+html:not(.tema-hijau):not(#_) body table thead th, html:not(.tema-hijau):not(#_) body table.matriks thead th,
+html:not(.tema-hijau):not(#_) body table.tabel thead th, html:not(.tema-hijau):not(#_) body table.xl thead th { background: #1f5fbf !important; background-image: none !important; color: #fff !important; }
+html:not(.tema-hijau):not(#_) body table thead tr + tr th { background: #2a6bcb !important; }
+html:not(.tema-hijau):not(#_) body table thead th { border-color: rgba(255,255,255,.35) #0f3f8f #0f3f8f rgba(255,255,255,.35) !important; }
+
+/* Judul kolom tabel — KEDUA tampilan: Kantor = gradasi biru, Hijau klasik = gradasi hijau; tulisan hitam (14 Nov 2026) */
+html:not(.tema-hijau):not(#_) body table:not(#_) thead th,
+html:not(.tema-hijau):not(#_) body table.tabel:not(#_) thead th,
+html:not(.tema-hijau):not(#_) body table.tabel:not(#_) thead th.sub-kolom,
+html:not(.tema-hijau):not(#_) body table.tabel:not(#_) thead tr + tr th,
+html:not(.tema-hijau):not(#_) body table:not(#_) thead tr + tr th,
+html:not(.tema-hijau):not(#_) body table.matriks:not(#_) thead th,
+html:not(.tema-hijau):not(#_) body table.tabel.tabel-anggota:not(#_) thead th.sub-kolom,
+html:not(.tema-hijau):not(#_) body table.xl:not(#_) thead th { background: linear-gradient(120deg, #2f6fd0 0%, #4a8be0 45%, #6aa8ec 100%) fixed !important; background-image: linear-gradient(120deg, #2f6fd0 0%, #4a8be0 45%, #6aa8ec 100%) !important; }
+html.tema-kantor.tema-hijau:not(#_) body table:not(#_) thead th,
+html.tema-kantor.tema-hijau:not(#_) body table.tabel:not(#_) thead th,
+html.tema-kantor.tema-hijau:not(#_) body table.tabel:not(#_) thead th.sub-kolom,
+html.tema-kantor.tema-hijau:not(#_) body table.tabel:not(#_) thead tr + tr th,
+html.tema-kantor.tema-hijau:not(#_) body table:not(#_) thead tr + tr th,
+html.tema-kantor.tema-hijau:not(#_) body table.matriks:not(#_) thead th,
+html.tema-kantor.tema-hijau:not(#_) body table.tabel.tabel-anggota:not(#_) thead th.sub-kolom,
+html.tema-kantor.tema-hijau:not(#_) body table.xl:not(#_) thead th,
+html.tema-hijau:not(#_) body table:not(#_) thead th,
+html.tema-hijau:not(#_) body table.tabel:not(#_) thead th,
+html.tema-hijau:not(#_) body table.tabel:not(#_) thead th.sub-kolom,
+html.tema-hijau:not(#_) body table.tabel:not(#_) thead tr + tr th,
+html.tema-hijau:not(#_) body table:not(#_) thead tr + tr th,
+html.tema-hijau:not(#_) body table.matriks:not(#_) thead th,
+html.tema-hijau:not(#_) body table.tabel.tabel-anggota:not(#_) thead th.sub-kolom,
+html.tema-hijau:not(#_) body table.xl:not(#_) thead th { background: linear-gradient(120deg, #3aa57f 0%, #55bb97 45%, #78cfb0 100%) fixed !important; background-image: linear-gradient(120deg, #3aa57f 0%, #55bb97 45%, #78cfb0 100%) !important; }
+html:not(.tema-hijau):not(#_) body table:not(#_) thead th,
+html:not(.tema-hijau):not(#_) body table.tabel:not(#_) thead th,
+html:not(.tema-hijau):not(#_) body table.tabel:not(#_) thead th.sub-kolom,
+html:not(.tema-hijau):not(#_) body table.tabel:not(#_) thead tr + tr th,
+html:not(.tema-hijau):not(#_) body table:not(#_) thead tr + tr th,
+html:not(.tema-hijau):not(#_) body table.matriks:not(#_) thead th,
+html:not(.tema-hijau):not(#_) body table.tabel.tabel-anggota:not(#_) thead th.sub-kolom,
+html:not(.tema-hijau):not(#_) body table.xl:not(#_) thead th,
+html:not(.tema-hijau):not(#_) body table:not(#_) thead th *:not(svg):not(.btn):not(.btn *),
+html.tema-kantor.tema-hijau:not(#_) body table:not(#_) thead th,
+html.tema-kantor.tema-hijau:not(#_) body table.tabel:not(#_) thead th,
+html.tema-kantor.tema-hijau:not(#_) body table.tabel:not(#_) thead th.sub-kolom,
+html.tema-kantor.tema-hijau:not(#_) body table.tabel:not(#_) thead tr + tr th,
+html.tema-kantor.tema-hijau:not(#_) body table:not(#_) thead tr + tr th,
+html.tema-kantor.tema-hijau:not(#_) body table.matriks:not(#_) thead th,
+html.tema-kantor.tema-hijau:not(#_) body table.tabel.tabel-anggota:not(#_) thead th.sub-kolom,
+html.tema-kantor.tema-hijau:not(#_) body table.xl:not(#_) thead th,
+html.tema-kantor.tema-hijau:not(#_) body table:not(#_) thead th *:not(svg):not(.btn):not(.btn *),
+html.tema-hijau:not(#_) body table:not(#_) thead th,
+html.tema-hijau:not(#_) body table.tabel:not(#_) thead th,
+html.tema-hijau:not(#_) body table.tabel:not(#_) thead th.sub-kolom,
+html.tema-hijau:not(#_) body table.tabel:not(#_) thead tr + tr th,
+html.tema-hijau:not(#_) body table:not(#_) thead tr + tr th,
+html.tema-hijau:not(#_) body table.matriks:not(#_) thead th,
+html.tema-hijau:not(#_) body table.tabel.tabel-anggota:not(#_) thead th.sub-kolom,
+html.tema-hijau:not(#_) body table.xl:not(#_) thead th,
+html.tema-hijau:not(#_) body table:not(#_) thead th *:not(svg):not(.btn):not(.btn *) { color: #111 !important; -webkit-text-fill-color: #111 !important; text-shadow: none !important; }
+html:not(#_) body table thead th { border-color: rgba(255,255,255,.4) rgba(0,0,0,.55) rgba(0,0,0,.55) rgba(255,255,255,.4) !important; }
+
+/* Kartu berisi tabel: tanpa garis kotak luar, cukup garis tabel (kedua tampilan) */
+html:not(#_) body .kartu:has(> .tabel-bungkus) { border: 0 !important; box-shadow: none !important; background: transparent !important; }
+html:not(#_) body .kartu:has(> .tabel-bungkus) > .kartu-kepala { border-bottom: 0 !important; background: transparent !important; box-shadow: none !important; padding-left: 2px !important; padding-right: 2px !important; }
+
+/* Tombol Portal: hijau UIS di kedua tampilan */
+html.tema-kantor.tema-hijau:not(#_) body a[title="Kembali ke Daftar Modul"]:not(#_), html.tema-hijau:not(#_) body a[title="Kembali ke Daftar Modul"]:not(#_) { background: #1f9a45 !important; background-image: none !important; border: 1px solid #111 !important; color: #fff !important; }
+html.tema-kantor.tema-hijau:not(#_) body a[title="Kembali ke Daftar Modul"]:not(#_) *, html.tema-hijau:not(#_) body a[title="Kembali ke Daftar Modul"]:not(#_) * { color: #fff !important; stroke: #fff !important; -webkit-text-fill-color: #fff !important; }
+
+/* Kartu berisi tabel tanpa garis luar — tampilan Hijau klasik */
+html.tema-kantor.tema-hijau:not(#_) body .kartu:has(> .tabel-bungkus):not(#_), html.tema-hijau:not(#_) body .kartu:has(> .tabel-bungkus):not(#_) { border: 0 !important; box-shadow: none !important; background: transparent !important; outline: 0 !important; }
+html.tema-kantor.tema-hijau:not(#_) body .kartu:has(> .tabel-bungkus):not(#_) > .kartu-kepala, html.tema-hijau:not(#_) body .kartu:has(> .tabel-bungkus):not(#_) > .kartu-kepala { border: 0 !important; background: transparent !important; box-shadow: none !important; }
+
+/* Garis tabel seragam: 1px hitam halus, tidak berganda (kedua tampilan, semua tabel) (15 Nov 2026) */
+html:not(#_) body table:not(#_):not(.tanpa-garis) th:not(.grup-izin):not(.grup-izin), html:not(#_) body table:not(#_):not(.tanpa-garis) td:not(.grup-izin):not(.grup-izin) {
+  border-top-width: 0 !important; border-left-width: 0 !important; border-right-width: 1px !important; border-bottom-width: 1px !important;
+  border-style: solid !important;
+}
+html:not(#_) body table:not(#_):not(.tanpa-garis) tbody td:not(.grup-izin):not(.grup-izin), html:not(#_) body table:not(#_):not(.tanpa-garis) tfoot td, html:not(#_) body table:not(#_):not(.tanpa-garis) tbody th { border-color: #111 !important; }
+html:not(#_) body table:not(#_):not(.tanpa-garis) tr > :last-child { border-right-width: 1px !important; }
+html:not(#_) body .kalender table:not(#_) th, html:not(#_) body .kalender table:not(#_) td { border-width: 0 !important; }
+
+/* Tombol "Ubah" di judul tabel: biru (Kantor) / hijau (Hijau klasik) mengikuti tema */
+html:not(.tema-hijau):not(#_):not(#_) body table thead th .btn.btn-garis,
+html:not(.tema-hijau):not(#_):not(#_) body table thead th button.btn-garis,
+html:not(.tema-hijau):not(#_):not(#_) body table thead th a.btn.btn-garis { background: #1f5fbf !important; background-image: none !important; border: 1px solid #0b2e6b !important; box-shadow: 0 1px 2px rgba(0,0,0,.25) !important; }
+html:not(.tema-hijau):not(#_):not(#_) body table thead th .btn.btn-garis:hover,
+html:not(.tema-hijau):not(#_):not(#_) body table thead th button.btn-garis:hover,
+html:not(.tema-hijau):not(#_):not(#_) body table thead th a.btn.btn-garis:hover { background: #2a6fd6 !important; }
+html:not(.tema-hijau):not(#_):not(#_) body table thead th .btn.btn-garis, html:not(.tema-hijau):not(#_):not(#_) body table thead th .btn.btn-garis *, html:not(.tema-hijau):not(#_):not(#_) body table thead th .btn.btn-garis svg, html:not(.tema-hijau):not(#_):not(#_) body table thead th .btn.btn-garis svg *,
+html:not(.tema-hijau):not(#_):not(#_) body table thead th button.btn-garis, html:not(.tema-hijau):not(#_):not(#_) body table thead th button.btn-garis *, html:not(.tema-hijau):not(#_):not(#_) body table thead th button.btn-garis svg, html:not(.tema-hijau):not(#_):not(#_) body table thead th button.btn-garis svg *,
+html:not(.tema-hijau):not(#_):not(#_) body table thead th a.btn.btn-garis, html:not(.tema-hijau):not(#_):not(#_) body table thead th a.btn.btn-garis *, html:not(.tema-hijau):not(#_):not(#_) body table thead th a.btn.btn-garis svg, html:not(.tema-hijau):not(#_):not(#_) body table thead th a.btn.btn-garis svg * { color: #fff !important; -webkit-text-fill-color: #fff !important; stroke: #fff !important; text-shadow: none !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th .btn.btn-garis,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th button.btn-garis,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th a.btn.btn-garis { background: #1f6b57 !important; background-image: none !important; border: 1px solid #0a2a22 !important; box-shadow: 0 1px 2px rgba(0,0,0,.25) !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th .btn.btn-garis:hover,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th button.btn-garis:hover,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th a.btn.btn-garis:hover { background: #27806a !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th .btn.btn-garis, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th .btn.btn-garis *, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th .btn.btn-garis svg, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th .btn.btn-garis svg *,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th button.btn-garis, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th button.btn-garis *, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th button.btn-garis svg, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th button.btn-garis svg *,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th a.btn.btn-garis, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th a.btn.btn-garis *, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th a.btn.btn-garis svg, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th a.btn.btn-garis svg * { color: #fff !important; -webkit-text-fill-color: #fff !important; stroke: #fff !important; text-shadow: none !important; }
+
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th .btn.btn-garis,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th button.btn-garis,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th a.btn.btn-garis,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table.tabel thead th .btn.btn-garis,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table.matriks thead th .btn.btn-garis { background: #1f6b57 !important; background-image: none !important; border: 1px solid #0a2a22 !important; box-shadow: 0 1px 2px rgba(0,0,0,.25) !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th .btn.btn-garis:hover,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th button.btn-garis:hover,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th a.btn.btn-garis:hover,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table.tabel thead th .btn.btn-garis:hover,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table.matriks thead th .btn.btn-garis:hover { background: #27806a !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th .btn.btn-garis, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th .btn.btn-garis *, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th .btn.btn-garis svg, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th .btn.btn-garis svg *,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th button.btn-garis, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th button.btn-garis *, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th button.btn-garis svg, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th button.btn-garis svg *,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th a.btn.btn-garis, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th a.btn.btn-garis *, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th a.btn.btn-garis svg, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table thead th a.btn.btn-garis svg *,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table.tabel thead th .btn.btn-garis, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table.tabel thead th .btn.btn-garis *, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table.tabel thead th .btn.btn-garis svg, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table.tabel thead th .btn.btn-garis svg *,
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table.matriks thead th .btn.btn-garis, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table.matriks thead th .btn.btn-garis *, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table.matriks thead th .btn.btn-garis svg, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body table.matriks thead th .btn.btn-garis svg * { color: #fff !important; -webkit-text-fill-color: #fff !important; stroke: #fff !important; text-shadow: none !important; }
+
+/* Sudut tabel: warna judul & isi tidak keluar dari lengkung bingkai (semua tabel, kedua tampilan) */
+html:not(#_) body .tabel-bungkus:not(#_) > table,
+html:not(#_) body .tabel-gulung:not(#_) > table,
+html:not(#_) body .tabel-wrap:not(#_) > table,
+html:not(#_) body .lembar:not(#_) > table { border-top-left-radius: 10px; border-top-right-radius: 10px; border-bottom-left-radius: 10px; border-bottom-right-radius: 10px; }
+html:not(#_) body .tabel-bungkus:not(#_),
+html:not(#_) body .tabel-gulung:not(#_),
+html:not(#_) body .tabel-wrap:not(#_),
+html:not(#_) body .lembar:not(#_) { border-radius: 12px !important; }
+html:not(#_) body .tabel-bungkus:not(#_) > table thead tr:first-child th:first-child,
+html:not(#_) body .tabel-bungkus:not(#_) > table thead tr:first-child > :first-child,
+html:not(#_) body .tabel-gulung:not(#_) > table thead tr:first-child th:first-child,
+html:not(#_) body .tabel-gulung:not(#_) > table thead tr:first-child > :first-child,
+html:not(#_) body .tabel-wrap:not(#_) > table thead tr:first-child th:first-child,
+html:not(#_) body .tabel-wrap:not(#_) > table thead tr:first-child > :first-child,
+html:not(#_) body .lembar:not(#_) > table thead tr:first-child th:first-child,
+html:not(#_) body .lembar:not(#_) > table thead tr:first-child > :first-child { border-top-left-radius: 10px !important; }
+html:not(#_) body .tabel-bungkus:not(#_) > table thead tr:first-child th:last-child,
+html:not(#_) body .tabel-bungkus:not(#_) > table thead tr:first-child > :last-child,
+html:not(#_) body .tabel-gulung:not(#_) > table thead tr:first-child th:last-child,
+html:not(#_) body .tabel-gulung:not(#_) > table thead tr:first-child > :last-child,
+html:not(#_) body .tabel-wrap:not(#_) > table thead tr:first-child th:last-child,
+html:not(#_) body .tabel-wrap:not(#_) > table thead tr:first-child > :last-child,
+html:not(#_) body .lembar:not(#_) > table thead tr:first-child th:last-child,
+html:not(#_) body .lembar:not(#_) > table thead tr:first-child > :last-child { border-top-right-radius: 10px !important; }
+html:not(#_) body .tabel-bungkus:not(#_) > table:not(:has(tfoot)) tbody tr:last-child > :first-child,
+html:not(#_) body .tabel-bungkus:not(#_) > table tfoot tr:last-child > :first-child,
+html:not(#_) body .tabel-gulung:not(#_) > table:not(:has(tfoot)) tbody tr:last-child > :first-child,
+html:not(#_) body .tabel-gulung:not(#_) > table tfoot tr:last-child > :first-child,
+html:not(#_) body .tabel-wrap:not(#_) > table:not(:has(tfoot)) tbody tr:last-child > :first-child,
+html:not(#_) body .tabel-wrap:not(#_) > table tfoot tr:last-child > :first-child,
+html:not(#_) body .lembar:not(#_) > table:not(:has(tfoot)) tbody tr:last-child > :first-child,
+html:not(#_) body .lembar:not(#_) > table tfoot tr:last-child > :first-child { border-bottom-left-radius: 10px !important; }
+html:not(#_) body .tabel-bungkus:not(#_) > table:not(:has(tfoot)) tbody tr:last-child > :last-child,
+html:not(#_) body .tabel-bungkus:not(#_) > table tfoot tr:last-child > :last-child,
+html:not(#_) body .tabel-gulung:not(#_) > table:not(:has(tfoot)) tbody tr:last-child > :last-child,
+html:not(#_) body .tabel-gulung:not(#_) > table tfoot tr:last-child > :last-child,
+html:not(#_) body .tabel-wrap:not(#_) > table:not(:has(tfoot)) tbody tr:last-child > :last-child,
+html:not(#_) body .tabel-wrap:not(#_) > table tfoot tr:last-child > :last-child,
+html:not(#_) body .lembar:not(#_) > table:not(:has(tfoot)) tbody tr:last-child > :last-child,
+html:not(#_) body .lembar:not(#_) > table tfoot tr:last-child > :last-child { border-bottom-right-radius: 10px !important; }
+
+/* Tulisan di dalam kotak isian = ukuran tulisan menu (12,5px) */
+html:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body input:not([type=hidden]):not([type=radio]):not([type=checkbox]):not([type=range]):not([type=file]), html:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body select, html:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body textarea { font-size: 12.5px !important; }
+html:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body input[type=date]::-webkit-datetime-edit, html:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body input[type=time]::-webkit-datetime-edit, html:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body input[type=month]::-webkit-datetime-edit { font-size: 12.5px !important; }
+html:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body input::placeholder, html:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) body textarea::placeholder { font-size: 12.5px !important; }
+
+/* === PARITAS KANTOR & HIJAU KLASIK (otomatis) === */
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body label, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .cek, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .cek span { font-weight: 500 !important; font-size: max(.9rem, 12px) !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body td.sel textarea.v-unit, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body td.sel input.v-unit, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body td.sel input[type=number], html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body td.sel input[type=date] { border: 0 !important; border-radius: 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl input:not([type=checkbox]):not([type=radio]), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl textarea, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl select { border: 0 !important; border-radius: 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl input:focus, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl textarea:focus, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl select:focus, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body td.sel textarea.v-unit:focus, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body td.sel input.v-unit:focus, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl td:focus-within, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl td.sel:focus-within { border: 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body thead th .btn.btn-garis { border: 0 !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 6px !important; padding: 5px 14px !important; font-weight: 700 !important; border-radius: 8px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table tbody td, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table tfoot td, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table tfoot th, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table tbody th { border: 1px solid #111 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table thead th { border: 1px solid #111 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .tabel-bungkus, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .tabel-gulung, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .tabel-wrap { border: 1.5px solid #111 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tanpa-garis td, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tanpa-garis th, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .kalender table td, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .kalender table th { border: 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body td.kolom-no, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body td.kk-no { text-align: center !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td { vertical-align: middle !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td.sel input.sel-tw, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td.sel input[type=number] { text-align: center !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td.hitung, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td.hitung * { text-align: center !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td.hitung code { padding: 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td.sel-lama input { text-align: center !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body input:not([type=hidden]):not([type=radio]):not([type=checkbox]):not([type=range]):not([type=file]), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body select, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body textarea { font-size: 14px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body input[type=date]::-webkit-datetime-edit, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body input[type=time]::-webkit-datetime-edit { font-size: 14px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td code, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td a:not(.btn), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td input:not([type=hidden]):not([type=checkbox]):not([type=radio]), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td select, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td textarea, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td .v-unit, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td .sub, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td button.tambah-tanggal { font-size: 12.5px !important; line-height: 1.45 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td input::placeholder, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td textarea::placeholder { font-size: 12.5px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td input[type="date"]::-webkit-datetime-edit { font-size: 12.5px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td input.v-unit.v-unit.v-unit[class], html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td input[type].v-unit.v-unit.v-unit { font-size: 12.5px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl thead th, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl thead th *:not(svg):not(.btn):not(.btn *) { font-size: 13px !important; line-height: 1.35 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td.sel-pic, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td.sel-pic .potong, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td.sel-prioritas { text-align: center !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td.sel-prioritas { vertical-align: middle !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab th:first-child, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab td:first-child { padding-left: 16px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab th:last-child, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab td:last-child { padding-right: 16px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab td input[type="checkbox"], html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab th input[type="checkbox"] { margin: 0 6px 0 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab th:first-child, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab td:first-child { padding-left: 26px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab th:last-child, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab td:last-child { padding-right: 22px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .tabel-bungkus:has(table.tabel-rab) { padding: 10px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab th:first-child, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab td:first-child { padding-left: 14px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab th:last-child, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab td:last-child { padding-right: 14px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .tabel-bungkus:has(table.tabel-rab) { border: 1.5px solid #111 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .tabel-bungkus:has(table.tabel-rab) > table.tabel-rab { border: 1.5px solid #111 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab thead th:first-child { width: 1% !important; min-width: 0 !important; padding-left: 10px !important; padding-right: 10px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab tbody td:first-child { padding-left: 10px !important; padding-right: 8px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab thead th:last-child, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab tbody td:last-child { border-right: 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .kartu-kepala { padding: 7px 14px !important; min-height: 0 !important; height: auto !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .kartu-kepala h2 { font-size: .92rem !important; line-height: 1.3 !important; margin: 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) { border-bottom: 1px solid #111 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tabel-rab tr.baris-program > td:first-child { border-left: 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table th, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td { border-width: 0 1px 1px 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.matriks th, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.matriks td { border-width: 0 1px 1px 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .tabel-bungkus > table, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .tabel-gulung > table, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .tabel-wrap > table { border-top: 0 !important; border-left: 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tanpa-garis th, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.tanpa-garis td { border-width: 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .kalender table { border-top: 0 !important; border-left: 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body a[title="Kembali ke Daftar Modul"] { border: 1px solid #111 !important; font-weight: 700 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) { border-bottom: 1px solid #111 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body a[title="Kembali ke Daftar Modul"] { border: 1px solid #111 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table th, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td b, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td a:not(.btn), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td span:not(.lc):not(.lencana):not(.ikon):not(.avatar):not(.sub), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td code, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td input:not([type=hidden]):not([type=checkbox]):not([type=radio]), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td select, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td textarea { font-size: 13px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .sub, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td small, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .kecil, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .lemah, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .wkt { font-size: 12px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .lc, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .lencana, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .label-kegiatan { font-size: 11.5px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .btn, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .btn * { font-size: 12px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table thead th { font-size: 12px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td a:not(.btn), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td code, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td span:not(.lc):not(.lencana):not(.ikon):not(.avatar):not(.sub), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td input:not([type=hidden]):not([type=checkbox]):not([type=radio]), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td select, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td textarea { font-size: 12.5px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td b, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td strong { font-size: 13px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .sub, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td small, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .kecil, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .lemah, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .wkt { font-size: 11.5px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .lc, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .lencana, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .label-kegiatan { font-size: 11px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table thead th { font-size: 13px !important; font-weight: 700 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table thead tr + tr th { font-size: 12px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table thead th .sub, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table thead th small, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table thead th .kecil { font-size: 11.5px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td a:not(.btn), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td code, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td span:not(.lc):not(.lencana):not(.ikon):not(.avatar):not(.sub), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td input:not([type=hidden]):not([type=checkbox]):not([type=radio]), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td select, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td textarea { font-size: 11.5px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td b, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td strong { font-size: 12px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .sub, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td small, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .kecil, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .lemah, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .wkt { font-size: 10.5px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .lc, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .lencana, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .label-kegiatan { font-size: 10px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .btn, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table td .btn * { font-size: 11px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table thead th { font-size: 12px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table thead tr + tr th { font-size: 11px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td input, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td select, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td textarea, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table.xl tbody td .v-unit { font-size: 11.5px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .kartu:has(> .tabel-bungkus) { border: 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .kartu:has(> .tabel-bungkus) > .kartu-kepala { border-bottom: 0 !important; padding-left: 2px !important; padding-right: 2px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table:not(#_):not(.tanpa-garis) th:not(.grup-izin):not(.grup-izin), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table:not(#_):not(.tanpa-garis) td:not(.grup-izin):not(.grup-izin) { border-top-width: 0 !important; border-left-width: 0 !important; border-right-width: 1px !important; border-bottom-width: 1px !important; border-style: solid !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body table:not(#_):not(.tanpa-garis) tr > :last-child { border-right-width: 1px !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .kalender table:not(#_) th, html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .kalender table:not(#_) td { border-width: 0 !important; }
+html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .tabel-bungkus:not(#_), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .tabel-gulung:not(#_), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .tabel-wrap:not(#_), html:not(.tema-hijau):not(.tema-hijau):not(.tema-hijau):not(#_):not(#_):not(#_) body .lembar:not(#_) { border-radius: 12px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body label, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .cek, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .cek span { font-weight: 500 !important; font-size: max(.9rem, 12px) !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body td.sel textarea.v-unit, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body td.sel input.v-unit, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body td.sel input[type=number], html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body td.sel input[type=date] { border: 0 !important; border-radius: 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl input:not([type=checkbox]):not([type=radio]), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl textarea, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl select { border: 0 !important; border-radius: 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl input:focus, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl textarea:focus, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl select:focus, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body td.sel textarea.v-unit:focus, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body td.sel input.v-unit:focus, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl td:focus-within, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl td.sel:focus-within { border: 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body thead th .btn.btn-garis { border: 0 !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 6px !important; padding: 5px 14px !important; font-weight: 700 !important; border-radius: 8px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table tbody td, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table tfoot td, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table tfoot th, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table tbody th { border: 1px solid #111 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th { border: 1px solid #111 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .tabel-bungkus, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .tabel-gulung, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .tabel-wrap { border: 1.5px solid #111 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tanpa-garis td, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tanpa-garis th, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .kalender table td, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .kalender table th { border: 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body td.kolom-no, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body td.kk-no { text-align: center !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td { vertical-align: middle !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td.sel input.sel-tw, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td.sel input[type=number] { text-align: center !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td.hitung, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td.hitung * { text-align: center !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td.hitung code { padding: 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td.sel-lama input { text-align: center !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body input:not([type=hidden]):not([type=radio]):not([type=checkbox]):not([type=range]):not([type=file]), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body select, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body textarea { font-size: 14px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body input[type=date]::-webkit-datetime-edit, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body input[type=time]::-webkit-datetime-edit { font-size: 14px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td code, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td a:not(.btn), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td input:not([type=hidden]):not([type=checkbox]):not([type=radio]), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td select, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td textarea, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td .v-unit, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td .sub, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td button.tambah-tanggal { font-size: 12.5px !important; line-height: 1.45 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td input::placeholder, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td textarea::placeholder { font-size: 12.5px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td input[type="date"]::-webkit-datetime-edit { font-size: 12.5px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td input.v-unit.v-unit.v-unit[class], html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td input[type].v-unit.v-unit.v-unit { font-size: 12.5px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl thead th, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl thead th *:not(svg):not(.btn):not(.btn *) { font-size: 13px !important; line-height: 1.35 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td.sel-pic, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td.sel-pic .potong, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td.sel-prioritas { text-align: center !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td.sel-prioritas { vertical-align: middle !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab th:first-child, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab td:first-child { padding-left: 16px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab th:last-child, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab td:last-child { padding-right: 16px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab td input[type="checkbox"], html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab th input[type="checkbox"] { margin: 0 6px 0 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab th:first-child, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab td:first-child { padding-left: 26px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab th:last-child, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab td:last-child { padding-right: 22px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .tabel-bungkus:has(table.tabel-rab) { padding: 10px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab th:first-child, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab td:first-child { padding-left: 14px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab th:last-child, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab td:last-child { padding-right: 14px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .tabel-bungkus:has(table.tabel-rab) { border: 1.5px solid #111 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .tabel-bungkus:has(table.tabel-rab) > table.tabel-rab { border: 1.5px solid #111 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab thead th:first-child { width: 1% !important; min-width: 0 !important; padding-left: 10px !important; padding-right: 10px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab tbody td:first-child { padding-left: 10px !important; padding-right: 8px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab thead th:last-child, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab tbody td:last-child { border-right: 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .kartu-kepala { padding: 7px 14px !important; min-height: 0 !important; height: auto !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .kartu-kepala h2 { font-size: .92rem !important; line-height: 1.3 !important; margin: 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) { border-bottom: 1px solid #111 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tabel-rab tr.baris-program > td:first-child { border-left: 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table th, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td { border-width: 0 1px 1px 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.matriks th, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.matriks td { border-width: 0 1px 1px 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .tabel-bungkus > table, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .tabel-gulung > table, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .tabel-wrap > table { border-top: 0 !important; border-left: 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tanpa-garis th, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.tanpa-garis td { border-width: 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .kalender table { border-top: 0 !important; border-left: 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body a[title="Kembali ke Daftar Modul"] { border: 1px solid #111 !important; font-weight: 700 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .kartu > .kartu-kepala:not(.kepala-nusantara) { border-bottom: 1px solid #111 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body a[title="Kembali ke Daftar Modul"] { border: 1px solid #111 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table th, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td b, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td a:not(.btn), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td span:not(.lc):not(.lencana):not(.ikon):not(.avatar):not(.sub), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td code, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td input:not([type=hidden]):not([type=checkbox]):not([type=radio]), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td select, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td textarea { font-size: 13px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .sub, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td small, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .kecil, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .lemah, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .wkt { font-size: 12px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .lc, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .lencana, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .label-kegiatan { font-size: 11.5px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .btn, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .btn * { font-size: 12px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th { font-size: 12px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td a:not(.btn), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td code, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td span:not(.lc):not(.lencana):not(.ikon):not(.avatar):not(.sub), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td input:not([type=hidden]):not([type=checkbox]):not([type=radio]), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td select, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td textarea { font-size: 12.5px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td b, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td strong { font-size: 13px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .sub, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td small, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .kecil, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .lemah, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .wkt { font-size: 11.5px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .lc, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .lencana, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .label-kegiatan { font-size: 11px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th { font-size: 13px !important; font-weight: 700 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead tr + tr th { font-size: 12px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th .sub, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th small, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th .kecil { font-size: 11.5px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td a:not(.btn), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td code, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td span:not(.lc):not(.lencana):not(.ikon):not(.avatar):not(.sub), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td input:not([type=hidden]):not([type=checkbox]):not([type=radio]), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td select, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td textarea { font-size: 11.5px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td b, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td strong { font-size: 12px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .sub, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td small, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .kecil, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .lemah, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .wkt { font-size: 10.5px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .lc, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .lencana, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .label-kegiatan { font-size: 10px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .btn, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table td .btn * { font-size: 11px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead th { font-size: 12px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table thead tr + tr th { font-size: 11px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td input, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td select, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td textarea, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table.xl tbody td .v-unit { font-size: 11.5px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .kartu:has(> .tabel-bungkus) { border: 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .kartu:has(> .tabel-bungkus) > .kartu-kepala { border-bottom: 0 !important; padding-left: 2px !important; padding-right: 2px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table:not(#_):not(.tanpa-garis) th:not(.grup-izin):not(.grup-izin), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table:not(#_):not(.tanpa-garis) td:not(.grup-izin):not(.grup-izin) { border-top-width: 0 !important; border-left-width: 0 !important; border-right-width: 1px !important; border-bottom-width: 1px !important; border-style: solid !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body table:not(#_):not(.tanpa-garis) tr > :last-child { border-right-width: 1px !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .kalender table:not(#_) th, html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .kalender table:not(#_) td { border-width: 0 !important; }
+html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .tabel-bungkus:not(#_), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .tabel-gulung:not(#_), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .tabel-wrap:not(#_), html.tema-hijau.tema-hijau.tema-hijau.tema-hijau.tema-hijau:not(#_):not(#_):not(#_) body .lembar:not(#_) { border-radius: 12px !important; }

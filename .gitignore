@@ -1,0 +1,10 @@
+# Rahasia & data lokal — jangan masuk repositori
+/config/database.php
+/cadangan/
+/logs/*.log
+/database/.akun-uji.txt
+/modul/*/logs/*.log
+/modul/kinerja/uploads/
+/modul/sirkat/data/
+/modul/pmb/uploads/
+*.log

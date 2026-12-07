@@ -1,0 +1,30 @@
+-- Penilaian kinerja per bulan (SIM Kinerja). Penilaian triwulan (kinerja_evaluasi) tetap menjadi nilai resmi;
+-- nilai bulanan dapat dipakai penilai sebagai isian awal saat menilai triwulan.
+CREATE TABLE IF NOT EXISTS kinerja_evaluasi_bulan (
+  id              INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  periode_id      INT UNSIGNED NOT NULL,
+  pegawai_id      INT UNSIGNED NOT NULL,
+  bulan           CHAR(7) NOT NULL,
+  penilai_id      INT UNSIGNED NULL,
+  pk_pelayanan    TINYINT UNSIGNED NULL,
+  pk_akuntabel    TINYINT UNSIGNED NULL,
+  pk_kompeten     TINYINT UNSIGNED NULL,
+  pk_harmonis     TINYINT UNSIGNED NULL,
+  pk_loyal        TINYINT UNSIGNED NULL,
+  pk_adaptif      TINYINT UNSIGNED NULL,
+  pk_kolaboratif  TINYINT UNSIGNED NULL,
+  kekuatan        TEXT NULL,
+  perbaikan       TEXT NULL,
+  nilai_capaian   DECIMAL(6,2) NULL,
+  nilai_perilaku  DECIMAL(6,2) NULL,
+  nilai_akhir     DECIMAL(6,2) NULL,
+  predikat        VARCHAR(40) NOT NULL DEFAULT '',
+  status          ENUM('draft','final') NOT NULL DEFAULT 'draft',
+  difinalkan_pada DATETIME NULL,
+  dibuat          DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  diubah          DATETIME NULL ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  UNIQUE KEY uk_evaluasi_bulan (periode_id, pegawai_id, bulan),
+  KEY idx_eb_pegawai (pegawai_id),
+  CONSTRAINT fk_eb_pegawai FOREIGN KEY (pegawai_id) REFERENCES kinerja_pengguna (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

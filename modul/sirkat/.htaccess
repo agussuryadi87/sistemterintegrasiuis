@@ -1,0 +1,36 @@
+# SIRKAT UIS — pengaturan Apache
+
+# Arahkan pembukaan folder ke halaman utama
+DirectoryIndex index.php
+
+# Jangan tampilkan daftar isi folder
+Options -Indexes
+
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set Referrer-Policy "same-origin"
+</IfModule>
+
+# Tolak akses langsung ke berkas data dan cadangan
+<FilesMatch "\.(json|sql|md|log|bak|ini|old|orig|swp|zip|rar|7z|tar|gz|tgz|yml|yaml|lock|env|dist|inc|sh)$">
+    Require all denied
+</FilesMatch>
+
+<Files "config.php">
+    Require all denied
+</Files>
+
+<FilesMatch "^\.(?!htaccess$)">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule (^|/)\.(git|svn|env) - [F,L]
+</IfModule>
+
+# Kecuali berkas statis yang memang perlu dibaca peramban
+<FilesMatch "\.(css|js|png|jpg|jpeg|gif|svg|ico|woff2?)$">
+    Require all granted
+</FilesMatch>
